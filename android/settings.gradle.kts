@@ -25,3 +25,4 @@ dependencyResolutionManagement {
 rootProject.name = "Kust"
 include(":app")
 include(":bridge")
+include(":capture")
